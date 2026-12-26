@@ -1,0 +1,12 @@
+# AI Hub data and files made from it must not be shared
+data/
+outputs/
+*.pth
+*.pkl
+*.csv
+*.ipynb
+
+__pycache__/
+.venv/
+
+!results/*.csv
