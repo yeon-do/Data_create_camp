@@ -115,6 +115,18 @@ validation_image/
 validation_label/
 ```
 
+## My role (Do-yeon Park)
+
+This was a four-person team project.
+
+**Lead on the style classification model and data preparation**
+
+- **Image preprocessing (sole owner):** background removal with U2-Net, cropping with Mask R-CNN, resizing and padding, and augmentation.
+- **ResNet-18 model:** trained the classifier and tuned hyperparameters, such as the optimizer and batch size, through experiments.
+- **Label data:** removed labels that had no matching photo, and built the table of likes and dislikes for the 100 most active respondents.
+
+**With the whole team:** for collaborative filtering and the survey step, we each shared ideas and ran experiments, then worked together on the direction we chose.
+
 ## Data and sharing
 
 The data is not included. The competition provided it from [AI Hub](https://www.aihub.or.kr), whose [data policy](https://www.aihub.or.kr/intrcn/guid/usagepolicy.do?currMenu=151&topMenu=105) does not allow sharing it with others. AI Hub data is a project result of the Ministry of Science and ICT and the National Information Society Agency (NIA), Korea.
